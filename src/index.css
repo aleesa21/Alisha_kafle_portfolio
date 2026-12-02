@@ -35,3 +35,13 @@ p,h1{
   --section-padding: 120px 60px;
   --btn-padding:  11px 26px;
 }
+::-webkit-scrollbar{
+    width: 5px;
+}
+::-webkit-scrollbar-track{
+    background: #1a1510;
+}
+::-webkit-scrollbar-thumb{
+    background: #f0ede6;
+    border-radius: 5px;
+}
