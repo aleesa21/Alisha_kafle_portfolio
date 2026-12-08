@@ -2,37 +2,117 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <title>Alisha Kafle | Frontend Developer in Nepal</title>
     <meta
       name="description"
-      content="Alisha Kafle - Frontend Developer based in Nepal. Check out my portfolio, projects and skills."
+      content="Alisha Kafle is a frontend developer from Nepal building fast, modern web apps with React. Explore her portfolio, projects and skills."
     />
     <meta name="author" content="Alisha Kafle" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://alishakafle.com.np/" />
 
-    <meta property="og:title" content="Alisha Kafle | Frontend Developer" />
-    <meta
-      property="og:description"
-      content="Frontend Developer based in Nepal."
-    />
-    <meta property="og:url" content="https://alishakafle.com.np" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="color-scheme" content="dark" />
+
+    <!-- Loading screen (shows until React mounts) -->
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #0a0a0a;
+        color: #d6d6d6;
+        font-family: "DM Sans", system-ui, sans-serif;
+      }
+      .seo-fallback {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      .seo-fallback h1 {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: clamp(2rem, 6vw, 3.5rem);
+        line-height: 1.15;
+        color: #e8608a;
+        margin: 0 0 10px;
+      }
+      .seo-fallback p {
+        margin: 0 0 32px;
+        letter-spacing: 0.05em;
+        color: #9a9a9a;
+      }
+      .loader {
+        display: flex;
+        gap: 10px;
+      }
+      .loader span {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #e8608a;
+        animation: pulse 1.2s ease-in-out infinite;
+      }
+      .loader span:nth-child(2) { animation-delay: 0.2s; }
+      .loader span:nth-child(3) { animation-delay: 0.4s; }
+      @keyframes pulse {
+        0%, 80%, 100% { transform: scale(0.5); opacity: 0.4; }
+        40% { transform: scale(1); opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .loader span { animation: none; opacity: 0.8; }
+      }
+    </style>
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Alisha Kafle | Frontend Developer in Nepal" />
+    <meta property="og:description" content="Frontend developer from Nepal. React, modern web apps, portfolio and projects." />
+    <meta property="og:url" content="https://alishakafle.com.np/" />
     <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alisha Kafle",
+        "url": "https://alishakafle.com.np/",
+        "jobTitle": "Frontend Developer",
+        "address": { "@type": "PostalAddress", "addressCountry": "NP" },
+        "sameAs": [
+          "https://github.com/aleesa21",
+          "https://www.linkedin.com/in/alisha-kafle"
+        ]
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-      rel="stylesheet"
-    />
-    <title>Alisha Kafle | Frontend Developer</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="seo-fallback">
+        <h1>Alisha Kafle</h1>
+        <p>Frontend Developer · Nepal</p>
+        <div class="loader" aria-label="Loading">
+          <span></span><span></span><span></span>
+        </div>
+      </main>
+    </div>
+    <noscript>Alisha Kafle - Frontend Developer based in Nepal.</noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
