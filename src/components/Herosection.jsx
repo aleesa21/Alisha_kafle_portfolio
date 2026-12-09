@@ -38,7 +38,7 @@ export default function Herosection(){
 
           <div className="home_right">
             <div className="home_img_container">
-              <img className="alisha_img" src="akbest.png" alt="alisha"></img>
+              <img className="alisha_img" src="akbest.avif" alt="alisha"></img>
             </div>
           </div>
         </div>

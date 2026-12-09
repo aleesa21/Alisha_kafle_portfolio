@@ -6,7 +6,7 @@ export default function About() {
       <div className="about_main">
         <div className="about_left">
           <div className="about_img_container">
-            <img className="about_image" src="image.png" alt="alisha_pic"></img>
+            <img className="about_image" src="image.avif" alt="alisha_pic"></img>
           </div>
         </div>
         <div className="about_right">

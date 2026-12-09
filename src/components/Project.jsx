@@ -10,7 +10,7 @@ export default function Project() {
         <div className="project_card">
           <a href="https://ecom-react-project-woad.vercel.app/" target="_blank">
             <div className="proj_img">
-              <img src="mini_mart_v2.png" alt="website_image"></img>
+              <img src="mini_mart_v2.avif" alt="website_image"></img>
             </div>
             <div className="proj_info">
               <div className="proj_title">Mini Mart</div>
@@ -31,7 +31,7 @@ export default function Project() {
             rel="noopener noreferrer"
           >
             <div className="proj_img">
-              <img src="portfolio_project.png" alt="portfolio_image"></img>
+              <img src="portfolio_project.avif" alt="portfolio_image"></img>
             </div>
             <div className="proj_info">
               <div className="proj_title">Portfolio Website</div>
@@ -52,7 +52,7 @@ export default function Project() {
             target="_blank"
           >
             <div className="proj_img">
-              <img src="tailwind.png" alt="website_image"></img>
+              <img src="tailwind.avif" alt="website_image"></img>
             </div>
             <div className="proj_info">
               <div className="proj_title">Shop.co</div>
